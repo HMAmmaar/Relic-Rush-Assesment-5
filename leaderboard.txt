@@ -1,0 +1,9 @@
+156	James	Human vs AI
+132	Muhammad	Human vs AI
+96	Muhammad	Human vs AI
+95	Muhammad	2 Players
+38	Muhammad	Solo
+18	Harry	2 Players
+14	Zad	2 Players
+6	Zad	Human vs AI
+-2	Hakeem	2 Players
